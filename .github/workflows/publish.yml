@@ -11,11 +11,7 @@ env:
 
 jobs:
     build-and-publish:
-      strategy:
-        matrix:
-          os: [ubuntu-latest, ubuntu-24.04-arm]
-      name: Build and Publish
-      runs-on: ${{ matrix.os }}
+      runs-on: ubuntu-24.04-arm
       permissions:
           contents: read
           packages: write
