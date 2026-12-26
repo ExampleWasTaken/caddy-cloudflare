@@ -18,6 +18,6 @@ This repository is licensed under the [MIT License](./LICENSE).
 
 The container image distributes third-party software with is governed by its own respective license.
 
-> [!WARNING] Disclaimer
+> [!WARNING]
 > This repo exists mainly as a way for me to host a custom caddy build. I do not intend to officially maintain it, although you may expect regular maintenance due to my own use.
 
