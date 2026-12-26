@@ -24,6 +24,7 @@ jobs:
       meta-tags: |
         type=ref,event=branch
         type=sha
+        type=raw,value=latest
     secrets:
       registry-auths: |
         - registry: ghcr.io
